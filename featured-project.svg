@@ -15,31 +15,28 @@
     <g transform="translate(32 78)">
       <rect width="190" height="30" rx="4" fill="#2a2348" stroke="#c9b037" stroke-width="0.8"/>
       <text x="14" y="20" font-family="Inter, sans-serif" font-size="12" fill="#c9b037" font-weight="700" letter-spacing="1">CARDS:</text>
-      <text x="76" y="20" font-family="Inter, sans-serif" font-size="13" fill="#f0e6d3" font-weight="700">171,857</text>
+      <text x="76" y="20" font-family="Inter, sans-serif" font-size="13" fill="#f0e6d3" font-weight="700">75,047</text>
     </g>
     <g transform="translate(232 78)">
       <rect width="160" height="30" rx="4" fill="#2a2348" stroke="#c9b037" stroke-width="0.8"/>
-      <text x="14" y="20" font-family="Inter, sans-serif" font-size="12" fill="#c9b037" font-weight="700" letter-spacing="1">DECKS:</text>
-      <text x="80" y="20" font-family="Inter, sans-serif" font-size="13" fill="#f0e6d3" font-weight="700">37</text>
+      <text x="14" y="20" font-family="Inter, sans-serif" font-size="12" fill="#c9b037" font-weight="700" letter-spacing="1">UNITS:</text>
+      <text x="76" y="20" font-family="Inter, sans-serif" font-size="13" fill="#f0e6d3" font-weight="700">243</text>
     </g>
     <g transform="translate(402 78)">
       <rect width="200" height="30" rx="4" fill="#2a2348" stroke="#c9b037" stroke-width="0.8"/>
       <text x="14" y="20" font-family="Inter, sans-serif" font-size="12" fill="#c9b037" font-weight="700" letter-spacing="1">LANGS:</text>
-      <text x="76" y="20" font-family="Inter, sans-serif" font-size="13" fill="#f0e6d3" font-weight="700">ES · JP · ZH · KR</text>
+      <text x="72" y="20" font-family="Inter, sans-serif" font-size="12" fill="#f0e6d3" font-weight="700">ES·FR·JP·ZH·KR</text>
     </g>
-    <g transform="translate(612 78)">
-      <rect width="220" height="30" rx="4" fill="linear-gradient(90deg,#c9b037,#f4d76f)" stroke="#d4af37" stroke-width="0.8"/>
-      <rect width="220" height="30" rx="4" fill="#d4af37"/>
-      <text x="110" y="20" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1a1a2e" font-weight="700" letter-spacing="1">100% AoL THEME · GEMINI REASONING</text>
+    <g transform="translate(620 78)">
+      <rect width="290" height="30" rx="4" fill="#d4af37"/>
+      <text x="145" y="20" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" fill="#1a1a2e" font-weight="700" letter-spacing="0.5">100% AoL THEME · GEMINI REASONING</text>
     </g>
 
     <!-- Description -->
-    <text x="32" y="148" font-family="Georgia, serif" font-size="16" fill="#f0e6d3">Multilingual flashcards hosted on GCS for direct Anki import.</text>
-    <text x="32" y="172" font-family="Georgia, serif" font-size="15" fill="#a8a4b8">Vocabulary, function words, grammar patterns, sentence-mining, conjugation,</text>
-    <text x="32" y="192" font-family="Georgia, serif" font-size="15" fill="#a8a4b8">counters, synonyms, honorifics — all in the Imperial Golden Age theme.</text>
-    <text x="32" y="222" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#d4af37">Every interactive card carries a Gemini-generated</text>
-    <text x="357" y="222" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#d4af37" font-weight="700">— W H Y —</text>
-    <text x="446" y="222" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#d4af37">reasoning block.</text>
+    <text x="32" y="148" font-family="Georgia, serif" font-size="16" fill="#f0e6d3">A structured A1→B2 progressive course in 5 languages, hosted on GCS for direct Anki import.</text>
+    <text x="32" y="172" font-family="Georgia, serif" font-size="15" fill="#a8a4b8">Study units in order: Dialogue → Vocab → Grammar → Transform → Dictation. 4 from-zero</text>
+    <text x="32" y="192" font-family="Georgia, serif" font-size="15" fill="#a8a4b8">foundation units, native-speaker audio, zero multiple-choice — Imperial Golden Age theme.</text>
+    <text x="32" y="222" font-family="Georgia, serif" font-size="15" font-style="italic" fill="#d4af37">Every grammar card carries a Gemini-generated <tspan font-weight="700">— WHY —</tspan> reasoning block.</text>
 
     <!-- Repo URL pill -->
     <g transform="translate(32 240)">
