@@ -2,7 +2,7 @@
   <rect width="1280" height="510" fill="#1a1a2e"/>
 
   <text x="60" y="60" font-family="Inter, 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#d4af37" letter-spacing="6">— F L U E N C Y   T R A C K E R —</text>
-  <text x="60" y="86" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#a8a4b8">Currently A1 across all five — the A1→B2 course content is built; now studying toward C1–C2. Updated quarterly.</text>
+  <text x="60" y="86" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#a8a4b8">Currently A1 across all five — the full A1→C2 course content is built; now studying toward C1–C2. Updated quarterly.</text>
   <line x1="60" y1="100" x2="1220" y2="100" stroke="#d4af37" stroke-width="0.7" opacity="0.45"/>
 
   <!-- Column headers -->
